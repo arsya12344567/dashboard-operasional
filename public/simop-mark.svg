@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#141518"/>
+  <!-- Top horizontal bar + upper-left stem + middle bridge + lower-right stem + bottom bar -->
+  <path d="M12 12H52V21H21V28H37V36H52V52H12V43H43V36H28V28H12V12Z" fill="#F4F4F5"/>
+  <!-- Lower-left architectural block -->
+  <rect x="12" y="34" width="12" height="6" fill="#F4F4F5"/>
+  <!-- Signature Terracotta Copper accent bar -->
+  <rect x="40" y="24" width="12" height="9" fill="#EA580C"/>
+</svg>
